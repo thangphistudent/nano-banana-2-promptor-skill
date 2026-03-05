@@ -1,0 +1,13 @@
+{
+  "name": "nano-banana-2-promptor-skill",
+  "owner": {
+    "name": "thangphistudent"
+  },
+  "plugins": [
+    {
+      "name": "promptor",
+      "source": "./plugins/promptor",
+      "description": "Generates optimized Nano Banana 2 (Gemini 3.1) image prompts for ecommerce, marketing, and print-on-demand design"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "promptor",
+  "description": "Generates optimized Nano Banana 2 (Gemini 3.1) image generation prompts from natural conversation context. Specializes in ecommerce product photography, marketing visuals, social media graphics, and print-on-demand graphic design.",
+  "version": "1.0.0",
+  "author": {
+    "name": "thangphistudent"
+  },
+  "repository": "https://github.com/thangphistudent/nano-banana-2-promptor-skill",
+  "license": "MIT",
+  "keywords": [
+    "nano-banana-2",
+    "gemini",
+    "image-generation",
+    "prompt-engineering",
+    "ecommerce",
+    "print-on-demand",
+    "marketing",
+    "design"
+  ]
+}
